@@ -1,0 +1,13 @@
+{
+  "name": "floaro",
+  "displayName": "Floaro",
+  "version": "1.0.0",
+  "license": "UNLICENSED",
+  "icon": "./assets/icon.png",
+  "privacyPolicyUrl": "https://www.floaro.com/privacy-policy-2/",
+  "description": "Connect your Floaro workspace to Claude to review eBay stores, products and orders, and work on listings. Use permissions-help to set up routine lookups.",
+  "author": {
+    "name": "Floaro",
+    "url": "https://www.floaro.com"
+  }
+}
